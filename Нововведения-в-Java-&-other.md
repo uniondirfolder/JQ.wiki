@@ -1,3 +1,17 @@
+## Нововведения в Java
++ [Нововведения в Java 9: разбираем на примерах](https://tproger.ru/translations/java-9-features-examples/)
++ [Новая Java… Опять… Встречаем Java 10](https://javarush.ru/groups/posts/542-novaja-java-opjatjh-vstrechaem-java-10)
++ [What's new in Version 10.0?](https://www.ibm.com/docs/en/integration-bus/10.0?topic=overview-whats-new-in-version-100)
++ [Вышла Java 11: новые фичи и возможности](https://javarush.ru/groups/posts/1961-vihshla-java-11-novihe-fichi-i-vozmozhnosti-)
+
++ [Новые возможности в Java версий 12 — 17](https://habr.com/ru/post/575392/)
+
+
+
+
+
+
+
 ## Дополнительные материалы
 + [4 толковых канала на Youtube про технические собеседования](https://habr.com/ru/post/454264/)
 + [A list of fancy questions I've been asked during the interviews I had](https://github.com/d1mnewz/interviews)
@@ -18,3 +32,6 @@
 + [Хабрахабр - Шпаргалка Java программиста 4. Java Stream API](https://habrahabr.ru/company/luxoft/blog/270383/)
 + [METANIT.COM](http://metanit.com/java/tutorial/9.1.php)
 + [javadevblog.com](http://javadevblog.com/interfejsy-v-java-8-staticheskie-metody-metody-po-umolchaniyu-funktsional-ny-e-interfejsy.html)
++ [Применим возможности видеокарты в вашей Java-программе](https://dou.ua/lenta/articles/java-video-card-capabilities/?from=similar_posts)
++ [Идеальный код](https://dou.ua/lenta/articles/perfect-code/?from=similar_posts)
+
