@@ -37,31 +37,31 @@
 ***
 
 
-## JVM
+# JVM
 
 ***
 
-## Java Core
+# Java Core
 
 ***
 
-## Java Collections Framework
+# Java Collections Framework
 
 ***
 
-## Java 8
+# Java 8
 
 ***
 
-## Потоки ввода-вывода в Java
+# Потоки ввода-вывода в Java
 
 ***
 
-## Сериализация
+# Сериализация
 
 ***
 
-## Многопоточность
+# Многопоточность
 
 ***
 
