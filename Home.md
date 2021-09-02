@@ -15,7 +15,7 @@
 + [JVM](https://github.com/uniondirfolder/JQ/wiki/JVM)
      + За что отвечает JVM? (_Примитивы. Типы ссылок и значения_)
      + Classloader (_Загрузчик класса Bootstrap. Загрузчик класса расширений. Системный загрузчик. Пользовательский загрузчик классов_).
-     + Области данных времени выполнения (_The pc Register (PCR). Java Virtual Machine Stacks. Heap. Method Area. Run-Time Constant Pool. Native Method Stacks_).
+     + Области данных времени выполнения (_Run-Time Data Areas. The pc Register (PCR). Java Virtual Machine Stacks. Heap. Method Area. Run-Time Constant Pool. Native Method Stacks_).
      + Frames (_Локальные переменные. Стеки операндов (Operand Stacks). Динамическое связывание (Dynamic Linking). Нормальное завершение вызова метода_).
      + Execution Engine (_JIT Compiler, Garbage Collector_).
 + [Java Core]()
