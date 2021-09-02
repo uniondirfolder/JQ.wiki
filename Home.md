@@ -18,7 +18,7 @@
      + Области данных времени выполнения (_Run-Time Data Areas. The pc Register (PCR). Java Virtual Machine Stacks. Heap. Method Area. Run-Time Constant Pool. Native Method Stacks_).
      + Frames (_Локальные переменные. Стеки операндов (Operand Stacks). Динамическое связывание (Dynamic Linking). Нормальное завершение вызова метода_).
      + Execution Engine (_JIT Compiler, Garbage Collector_).
-+ [Java Core]()
++ [Java Core](https://github.com/uniondirfolder/JQ/wiki/Java-Core)
 + [Java 8]()
 + [Потоки ввода-вывода в Java]()
 + [Многопоточность]()
