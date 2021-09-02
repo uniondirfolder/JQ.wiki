@@ -19,7 +19,7 @@
      + Frames (_Локальные переменные. Стеки операндов (Operand Stacks). Динамическое связывание (Dynamic Linking). Нормальное завершение вызова метода_).
      + Execution Engine (_JIT Compiler, Garbage Collector_).
 + [Java Core](https://github.com/uniondirfolder/JQ/wiki/Java-Core)
-	 + Чем различаются JRE, JVM и JDK?
+     + Чем различаются JRE, JVM и JDK?
      + Какие существуют модификаторы доступа?
      + О чем говорит ключевое слово `final`?
      + Какими значениями инициализируются переменные по умолчанию?
