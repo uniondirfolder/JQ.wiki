@@ -127,7 +127,6 @@
      >+ Что такое _generics_?
      >+ Что такое _«интернационализация»_, _«локализация»_?
 + [JCF](https://github.com/uniondirfolder/JQ/wiki/Java-Collection-Framework)
-     >+  Что такое _«сериализация»_?
      >+  Что такое _«коллекция»_?
      >+  Назовите основные интерфейсы JCF и их реализации.
      >+  Расположите в виде иерархии следующие интерфейсы: `List`, `Set`, `Map`, `SortedSet`, `SortedMap`, `Collection`, `Iterable`, `Iterator`, `NavigableSet`, `NavigableMap`.
