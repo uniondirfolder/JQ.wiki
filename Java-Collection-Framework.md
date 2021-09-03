@@ -43,7 +43,7 @@ _«Коллекция»_ - это структура данных, набор к
         + `NavigableMap`
 + `Iterator`
 
-
+![Java Collections Framework Hierarchy](https://github.com/uniondirfolder/JQ/blob/master/src/com/nvv/itstep/hw/d06092021_p2/Java-Collections-Framework-Hierarchy.png)
 
 ## Почему `Map` — это не `Collection`, в то время как `List` и `Set` являются `Collection`?
 `Collection` представляет собой совокупность некоторых элементов. `Map` - это совокупность пар «ключ-значение».
