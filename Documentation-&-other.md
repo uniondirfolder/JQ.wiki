@@ -1,5 +1,20 @@
 ## [Java Platform, Standard Edition Documentation](https://docs.oracle.com/en/java/javase/index.html)
+>+ [Java SE 7 (Java EE, Java ME, Java FX, NetBeans)](https://docs.oracle.com/javase/7/docs/index.html)
+>+ [Java SE 8](https://docs.oracle.com/javase/8/)
+     >> [All books (Java SE, JAVA FX, Oracle Java SE Embedded, JavaFX Scene Builder 2)](https://docs.oracle.com/javase/8/javase-books.htm), [Java EE 8](https://www.oracle.com/java/technologies/java-ee-glance.html), [Java ME](https://www.oracle.com/java/technologies/javameoverview.html)
+>+ [JDK 9 (API Doc, Books, Videos)](https://docs.oracle.com/javase/9/)
+>+ [JDK 10 (API Doc, Books, Videos)](https://docs.oracle.com/javase/10/)
+>+ [JDK 11 (API Doc, Books)](https://docs.oracle.com/en/java/javase/11/)
+>+ [JDK 12 (API Doc, Books)](https://docs.oracle.com/en/java/javase/12/)
+>+ [JDK 13 (API Doc, Books)](https://docs.oracle.com/en/java/javase/13/)
+>+ [JDK 14 (API Doc, Books)](https://docs.oracle.com/en/java/javase/14/)
+>+ [JDK 15 (API Doc, Books)](https://docs.oracle.com/en/java/javase/15/)
+>+ [JDK 16 (API Doc, Books)](https://docs.oracle.com/en/java/javase/16/index.html)
+## [OpenJDK Wiki](https://wiki.openjdk.java.net/display/OpenJFX/Main)
 ## [Java Components](https://docs.oracle.com/en/java/java-components/index.html)
+## [NetBeans](https://netbeans.apache.org/)
+
+
 
 ## Нововведения в Java
 + [Нововведения в Java 9: разбираем на примерах](https://tproger.ru/translations/java-9-features-examples/)
