@@ -18,7 +18,6 @@
 ## [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
 ## [W3S](https://www.w3schools.com/)
 ## [Freecodecamp](https://www.youtube.com/c/Freecodecamp)
-## [Освоюємо Java](https://uk.wikibooks.org/wiki/%D0%9E%D1%81%D0%B2%D0%BE%D1%8E%D1%94%D0%BC%D0%BE_Java)
 
 
 
