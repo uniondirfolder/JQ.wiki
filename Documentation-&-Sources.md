@@ -12,10 +12,10 @@
 >+ [JDK 15 (API Doc, Books)](https://docs.oracle.com/en/java/javase/15/)
 >+ [JDK 16 (API Doc, Books)](https://docs.oracle.com/en/java/javase/16/index.html)
 ## [Java Components](https://docs.oracle.com/en/java/java-components/index.html)
+## [NetBeans](https://netbeans.apache.org/)
 ## [OpenJDK Wiki](https://wiki.openjdk.java.net/display/OpenJFX/Main)
 ![duke](https://github.com/uniondirfolder/JQ/blob/master/src/com/nvv/itstep/hw/d06092021_p2/duke-bicycle.png)
 ## [Wikipedia](https://en.wikipedia.org/wiki/Main_Page)
-## [NetBeans](https://netbeans.apache.org/)
 ## [W3S](https://www.w3schools.com/)
 ## [Freecodecamp](https://www.youtube.com/c/Freecodecamp)
 
