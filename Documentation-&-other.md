@@ -1,5 +1,6 @@
 ## [Java Platform, Standard Edition Documentation](https://docs.oracle.com/en/java/javase/index.html)
 >+ [Java SE 7 (Java EE, Java ME, Java FX, NetBeans)](https://docs.oracle.com/javase/7/docs/index.html)
+![jdk7](https://github.com/uniondirfolder/JQ/blob/master/src/com/nvv/itstep/hw/d06092021_p2/jdk7.PNG)
 >+ [Java SE 8](https://docs.oracle.com/javase/8/)
      >> [All books (Java SE, JAVA FX, Oracle Java SE Embedded, JavaFX Scene Builder 2)](https://docs.oracle.com/javase/8/javase-books.htm), [Java EE 8](https://www.oracle.com/java/technologies/java-ee-glance.html), [Java ME](https://www.oracle.com/java/technologies/javameoverview.html)
 >+ [JDK 9 (API Doc, Books, Videos)](https://docs.oracle.com/javase/9/)
@@ -13,7 +14,7 @@
 ## [OpenJDK Wiki](https://wiki.openjdk.java.net/display/OpenJFX/Main)
 ## [Java Components](https://docs.oracle.com/en/java/java-components/index.html)
 ## [NetBeans](https://netbeans.apache.org/)
-
+![duke](https://github.com/uniondirfolder/JQ/blob/master/src/com/nvv/itstep/hw/d06092021_p2/duke-bicycle.png)
 
 
 ## Нововведения в Java
