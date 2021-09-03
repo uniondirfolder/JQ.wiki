@@ -1,3 +1,6 @@
+## [Java Platform, Standard Edition Documentation](https://docs.oracle.com/en/java/javase/index.html)
+## [Java Components](https://docs.oracle.com/en/java/java-components/index.html)
+
 ## Нововведения в Java
 + [Нововведения в Java 9: разбираем на примерах](https://tproger.ru/translations/java-9-features-examples/)
 + [Новая Java… Опять… Встречаем Java 10](https://javarush.ru/groups/posts/542-novaja-java-opjatjh-vstrechaem-java-10)
@@ -5,10 +8,6 @@
 + [Вышла Java 11: новые фичи и возможности](https://javarush.ru/groups/posts/1961-vihshla-java-11-novihe-fichi-i-vozmozhnosti-)
 
 + [Новые возможности в Java версий 12 — 17](https://habr.com/ru/post/575392/)
-
-
-
-
 
 
 
