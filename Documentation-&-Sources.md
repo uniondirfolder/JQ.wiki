@@ -51,4 +51,4 @@
 + [Применим возможности видеокарты в вашей Java-программе](https://dou.ua/lenta/articles/java-video-card-capabilities/?from=similar_posts)
 + [Идеальный код](https://dou.ua/lenta/articles/perfect-code/?from=similar_posts)
 
-## [Video](https://github.com/uniondirfolder/uniondirfolder.github.io/blob/main/javares/video_java.html)
+## [Video](https://uniondirfolder.github.io/javares/video_java.html)
