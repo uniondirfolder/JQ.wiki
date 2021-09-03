@@ -51,4 +51,4 @@
 + [Применим возможности видеокарты в вашей Java-программе](https://dou.ua/lenta/articles/java-video-card-capabilities/?from=similar_posts)
 + [Идеальный код](https://dou.ua/lenta/articles/perfect-code/?from=similar_posts)
 
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/uXMTq81jG7Y?list=PL786bPIlqEjRDXpAKYbzpdTaOYsWyjtCX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+## [Videos](https://github.com/uniondirfolder/JQ/blob/master/src/com/nvv/itstep/hw/d06092021_p2/video.html)
