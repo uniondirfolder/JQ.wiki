@@ -42,6 +42,7 @@ _«Коллекция»_ - это структура данных, набор к
     + `SortedMap` 
         + `NavigableMap`
 + `Iterator`
+
 [docs.oracle.com](https://docs.oracle.com/javase/8/docs/api/java/lang/Iterable.html)
 ![Java Collections Framework Hierarchy](https://github.com/uniondirfolder/JQ/blob/master/src/com/nvv/itstep/hw/d06092021_p2/Java-Collections-Framework-Hierarchy.png)
 
