@@ -54,5 +54,6 @@
 + [Применим возможности видеокарты в вашей Java-программе](https://dou.ua/lenta/articles/java-video-card-capabilities/?from=similar_posts)
 + [Идеальный код](https://dou.ua/lenta/articles/perfect-code/?from=similar_posts)
 + [Flex](https://dev.to/bharati21/css-flexbox-making-layout-design-easy-part-1-24l5#:~:text=A%20flex%20container%27s%20or%20item%27s%20height%20or%20width%2C,the%20main-axis%20starting%20from%20the%20main-start%20towards%20main-end.)
++ [Аннотации в Java. Не путать с комментариями](https://gb.ru/posts/java_annotations)
 ***
 ## [Video](https://uniondirfolder.github.io/javares/video_java.html)
